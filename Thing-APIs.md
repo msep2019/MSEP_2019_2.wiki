@@ -2,14 +2,16 @@
 - URL: http://host:port/req/things
 - Method: POST
 - Input body JSON:
-`{
+`
+{
 	"name":"SensorTag f0:f8:f2:86:7a:82",
 	"description":"SensorTag located in room 1",
 	"properties" : {
 		"owner":"Huy Nguyen",
 		"color":"Black"
 	}
-}`
+}
+`
 
 **Get Thing**
 - URL: http://host:port/req/things(thing_id)
