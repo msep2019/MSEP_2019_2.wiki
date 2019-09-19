@@ -41,8 +41,7 @@ Supported query parameters
 - $top=10
 - $filter=result gt 16
 
-Supported functions in filter: gt, ge, lt, le, and, or
-
+Supported functions in filter: gt, ge, lt, le, and, or. Other functions will be supported in next release.
 - Output JSON:
 ```
 [
