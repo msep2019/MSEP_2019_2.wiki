@@ -79,7 +79,7 @@ Supported functions in filter: gt, ge, lt, le, and, or
 }
 ```
 
-**Get thingof datastream**
+**Get thing of datastream**
 - URL: http://localhost:5000/req/datastreams(5d5d6bb86098f91c801fcaae)/thing
 - Method: GET
 - Output JSON:
