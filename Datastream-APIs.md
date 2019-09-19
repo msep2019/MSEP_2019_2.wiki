@@ -39,8 +39,10 @@
 Supported query parameters
 - $orderby=resultTime desc/asc
 - $top=10
-- $filter=result gt <value>
+- $filter=result gt 20
+
 Supported functions in filter: gt, ge, lt, le, and, or
+
 - Output JSON:
 ```
 [
