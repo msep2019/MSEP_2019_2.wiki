@@ -1,4 +1,4 @@
-**Add Thing**
+> **Add Thing**
 - URL: http://host:port/req/things
 - Method: POST
 - Input body JSON:
@@ -15,7 +15,7 @@
 - URL: http://host:port/req/things(thing_id)
 - Method: GET
 - Output JSON:
-`{
+> {
     "@iot.id": "5d5d66917b112c09482d61cf",
     "@iot.selfLink": "localhost:5000/req/things(5d5d66917b112c09482d61cf)",
     "locations@iot.navigationLink": "things(5d5d66917b112c09482d61cf)/locations",
@@ -27,4 +27,4 @@
         "owner": "Huy Nguyen",
         "color": "Black"
     }
-}`
+}
