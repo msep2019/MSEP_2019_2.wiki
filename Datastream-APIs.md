@@ -39,7 +39,7 @@
 Supported query parameters
 - $orderby=resultTime desc/asc
 - $top=10
-- $filter=result gt 20
+- $filter=result gt 16
 
 Supported functions in filter: gt, ge, lt, le, and, or
 
